@@ -1,0 +1,58 @@
+[
+    {
+    "nama": "hanabi",
+    "counter": "popol kupa",
+    "ninjutsu": "petal barrage",
+    "skill priority": "skill 2 at level 1",
+    "laning": "marksman",
+    "guides": "hero spotlight"
+    }
+
+    {
+    "nama": "odete",
+    "counter": "mathilda",
+    "skill": "skill 1 at level 1",
+    "laning": "mage",
+    "guides": "hero spotlight"
+    }
+
+    {
+        "nama": "atlas",
+        "counter": "lolita",
+        "skill": "skill 1 at level 1",
+        "laning": "tank",
+        "guides":"hero spotlight"
+    }
+
+    {
+        "nama": "floryn",
+        "counter": "lucas",
+        "skill":"skill 1 at level 1",
+        "laning": "support",
+        "guides":"hero spotlight"
+    }
+
+    {
+        "nama": "tigreal",
+        "counter": "alucard",
+        "skill": "fearless",
+        "laning": "tank",
+        "guides": "hero spotlight"
+    }
+
+    {
+        "nama": "lylia",
+        "counter": "wanwan",
+        "skill": "angri gloom",
+        "laning": "mage",
+        "guides":"hero spotlight"
+    }
+
+    {
+        "nama": "nana",
+        "counter": "harley",
+        "skill": "molina's gift",
+        "laning": "mage",
+        "guides":"hero spotlight"
+    }
+]
